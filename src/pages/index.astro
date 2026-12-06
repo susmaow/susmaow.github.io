@@ -1,0 +1,111 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Su Sengupta";
+const description =
+  "Su Sengupta (Suranjana Sengupta), Product Operations Manager at Open Government Products in Singapore.";
+
+const person = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Su Sengupta",
+  alternateName: "Suranjana Sengupta",
+  pronouns: "she/her",
+  jobTitle: "Product Operations Manager",
+  email: "mailto:suranjana.sgupta@gmail.com",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Singapore",
+  },
+  worksFor: {
+    "@type": "Organization",
+    name: "Open Government Products",
+  },
+  sameAs: [
+    "https://www.linkedin.com/in/suranjana-sengupta-23a8958b",
+    "https://github.com/susmaow",
+  ],
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <script type="application/ld+json" set:html={JSON.stringify(person)} slot="head" />
+
+  <section class="intro" aria-labelledby="about-heading">
+    <div class="portrait">
+      <p class="initials" aria-hidden="true">SS</p>
+      <p class="todo">TODO: add a photo</p>
+    </div>
+    <div class="intro-text">
+      <p class="kicker">Product Operations Manager · Singapore</p>
+      <h1 id="about-heading">Su Sengupta</h1>
+      <p class="aka">Suranjana Sengupta · she/her</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="experience-heading">
+    <h2 id="experience-heading">Experience</h2>
+    <p class="order-note">Newest first.</p>
+    <ol class="timeline">
+      <li>
+        <h3>Product Operations Manager</h3>
+        <p class="meta">Open Government Products, Singapore</p>
+        <p class="dates">Apr 2025 to Present</p>
+      </li>
+      <li>
+        <h3>Senior Product Operations Specialist</h3>
+        <p class="meta">Open Government Products, Singapore</p>
+        <p class="dates">Feb 2024 to Apr 2025</p>
+      </li>
+      <li>
+        <h3>Product Operations (Pipeline)</h3>
+        <p class="meta">Lucasfilm (The Walt Disney Company), Singapore</p>
+        <p class="dates">Jan 2021 to Feb 2024</p>
+      </li>
+      <li>
+        <h3>Software Engineer, Pipeline &amp; Operations</h3>
+        <p class="meta">Lucasfilm (The Walt Disney Company), Singapore</p>
+        <p class="dates">Nov 2016 to Dec 2020</p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="skills-heading">
+    <h2 id="skills-heading">Skills</h2>
+    <div class="skill-group">
+      <h3>AI &amp; Enablement</h3>
+      <p>Agentic workflows (Claude Code, Cowork, Codex, Cursor), MCPs, Skills, OpenAI API, prompt engineering</p>
+    </div>
+    <div class="skill-group">
+      <h3>Data &amp; Tools</h3>
+      <p>
+        SQL (Postgres, MySQL), Grafana, Tableau, Zendesk, Notion, Linear, Jira, Confluence, Figma, DataDog, Python, TypeScript, APIs, GitHub, CLI, Zapier
+      </p>
+    </div>
+  </section>
+
+  <section aria-labelledby="education-heading">
+    <h2 id="education-heading">Education</h2>
+    <p class="edu-line">B.Eng, Computer Engineering, National University of Singapore (NUS), 2012 to 2016</p>
+  </section>
+
+  <section aria-labelledby="certificates-heading">
+    <h2 id="certificates-heading">Certificates</h2>
+    <p class="edu-line">Certified Scrum Product Owner</p>
+  </section>
+
+  <section aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Contact</h2>
+    <ul class="contact">
+      <li>
+        <a href="mailto:suranjana.sgupta@gmail.com">suranjana.sgupta@gmail.com</a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/suranjana-sengupta-23a8958b">LinkedIn</a>
+      </li>
+      <li>
+        <a href="https://github.com/susmaow">GitHub</a>
+      </li>
+    </ul>
+  </section>
+</BaseLayout>

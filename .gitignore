@@ -1,0 +1,9 @@
+dist/
+.astro/
+node_modules/
+npm-debug.log*
+.DS_Store
+.env
+.env.*
+.vscode/
+.idea/

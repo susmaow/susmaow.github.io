@@ -1,0 +1,17 @@
+{
+  "name": "susmaow-github-io",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.2.8",
+    "@fontsource-variable/source-sans-3": "^5.2.8",
+    "astro": "^7.4.14"
+  }
+}
