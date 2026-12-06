@@ -50,9 +50,6 @@ Create the page under `src/pages/`, then add it to the `links` list in `src/comp
 
 ## Still to fill in
 
-Visible notes on the About page:
+The only visible note on the About page is the photo placeholder at the top of `src/pages/index.astro` (the `.portrait` block). Replace it with a real photo, for example `public/portrait.jpg`, and give it alt text.
 
-- Replace the photo placeholder at the top of `src/pages/index.astro` (the `.portrait` block). Use a real photo, for example `public/portrait.jpg`, and give it alt text.
-- Pick a GitHub link. The page currently links to [github.com/susmaow](https://github.com/susmaow). Your resume lists [github.com/sura1128](https://github.com/sura1128).
-
-The bio, role dates, and highlight bullets are taken from the reviewed Product and User Ops resume. Edit them in `src/pages/index.astro` if you want the public wording to differ. The page does not include a phone number or visa and relocation lines.
+GitHub on the page is [github.com/susmaow](https://github.com/susmaow). The bio, role dates, and highlight bullets are taken from the reviewed Product and User Ops resume. Edit them in `src/pages/index.astro` if you want the public wording to differ. The page does not include a phone number or visa and relocation lines.
