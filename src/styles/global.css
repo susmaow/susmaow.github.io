@@ -376,6 +376,25 @@ h2 {
   margin: 0.2rem 0;
 }
 
+.skill-group {
+  margin: 0 0 1.1rem;
+}
+
+.skill-group:last-child {
+  margin-bottom: 0;
+}
+
+.skill-group h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 550;
+}
+
+.skill-group p {
+  margin: 0.25rem 0 0;
+}
+
 .todo {
   display: inline-block;
   margin: 0.75rem 0 0;

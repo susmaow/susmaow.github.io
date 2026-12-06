@@ -1,6 +1,6 @@
 # Su Sengupta
 
-Personal site for Su Sengupta (Suranjana Sengupta). This first version is the About page only: a short bio, an experience timeline, and contact links.
+Personal site for Su Sengupta (Suranjana Sengupta). This first version is the About page only: job titles and employers, skills, education, a certificate, and contact links. It does not include descriptions of the work.
 
 The page shell is a shared layout and header, so later pages can be added without rebuilding the frame. There is no blog and no projects section yet.
 
@@ -52,4 +52,4 @@ Create the page under `src/pages/`, then add it to the `links` list in `src/comp
 
 The only visible note on the About page is the photo placeholder at the top of `src/pages/index.astro` (the `.portrait` block). Replace it with a real photo, for example `public/portrait.jpg`, and give it alt text.
 
-GitHub on the page is [github.com/susmaow](https://github.com/susmaow). The bio, role dates, and highlight bullets are taken from the reviewed Product and User Ops resume. Edit them in `src/pages/index.astro` if you want the public wording to differ. The page does not include a phone number or visa and relocation lines.
+GitHub on the page is [github.com/susmaow](https://github.com/susmaow). Titles, dates, skills, education, and the certificate are taken from the reviewed Product and User Ops resume. Edit them in `src/pages/index.astro` if you want the public wording to differ. The page does not include a phone number or visa and relocation lines.
